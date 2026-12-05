@@ -499,3 +499,41 @@ tab tak ke liye good night
 .
 .
 #Good night guys
+1. Call by Value
+Call by Value is a method in which a copy of the actual variable is passed to a function. Changes made inside the function do not affect the original variable.
+#include <stdio.h>
+
+void change(int x) {
+    x = 100;
+}
+
+int main() {
+    int a = 10;
+    change(a);
+    printf("%d", a);
+    return 0;
+}
+
+
+Output:
+10
+
+
+2. Call by Reference Using Pointers
+C uses pointers to allow a function to modify the original variable indirectly by receiving its address.
+#include <stdio.h>
+
+void change(int *x) {
+    *x = 100;
+}
+
+int main() {
+    int a = 10;
+    change(&a);
+    printf("%d", a);
+    return 0;
+}
+
+
+Output:
+100
