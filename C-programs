@@ -579,3 +579,46 @@ int main() {
 
 Output:
 120
+6. Base Condition
+A base condition is the stopping condition of a recursive function. Without a proper base condition, recursion may continue until the program runs out of resources.
+7. Function Scope vs Lifetime
+- Scope defines where a variable can be accessed.
+- Lifetime defines how long a variable exists in memory during program execution.
+8. Advantages of Recursion
+- Simplifies certain complex problems.
+- Useful in tree and hierarchical data structures.
+- Helpful in divide-and-conquer algorithms.
+- Can make mathematical problems easier to implement.
+9. Disadvantages of Recursion
+- Uses additional function-call memory.
+- May be slower than iteration in some cases.
+- Incorrect base conditions can cause excessive recursion.
+
+GitHub Daily Workflow Update
+C Programming Learning Journal — Page 7
+Date: 05 December 2026
+Topics Learned
+- Call by Value
+- Pointer-based modification of variables
+- Local and Global Variables
+- Variable Scope and Lifetime
+- Recursion and Base Conditions
+- Recursive Function Execution
+Practical Implementation
+- Implemented functions using value-based parameters.
+- Explored modifying original variables using pointers.
+- Practiced local and global variable access.
+- Implemented a recursive factorial function.
+- Analyzed recursive function execution and stopping conditions.
+Key Learning
+Understanding function parameters, pointers, and recursion helps develop modular programming logic and provides a foundation for solving complex algorithmic problems.
+Progress
+Strengthened C programming fundamentals through function-based problem solving and practical code implementation.
+
+#CProgramming #Functions #Recursion #Pointers #ProgrammingLogic #LearningJourney
+
+
+
+
+GitHub commit message:
+docs: expand C programming notes on recursion and pointers
