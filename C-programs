@@ -622,3 +622,21 @@ Strengthened C programming fundamentals through function-based problem solving a
 
 GitHub commit message:
 docs: expand C programming notes on recursion and pointers
+
+. What is an Array?
+An array is a collection of elements of the same data type stored in consecutive memory locations and accessed using a common name with an index.
+
+Definition: An array allows us to store multiple values of the same type in a single variable.
+2. Declaration of an Array
+Syntax:
+data_type array_name[size];
+
+
+Example:
+int numbers[5];
+
+
+This creates an integer array capable of storing five elements.
+3. Array Initialization
+An array can be initialized at the time of declaration.
+int numbers[5] = {10, 20, 30, 40, 50};
