@@ -703,3 +703,16 @@ int main() {
 
 Output:
 Sum = 150
+
+7. Important Array Concepts
+- Index: Position of an element in an array.
+- Element: Individual value stored in an array.
+- Size: Number of elements an array can hold.
+- Traversal: Visiting array elements sequentially.
+- Out of Bounds: Accessing an index outside the valid array range, which causes undefined behavior in C.
+8. Advantages of Arrays
+1. Store multiple values under one variable name.
+2. Simplify data processing using loops.
+3. Provide efficient indexed access.
+4. Help implement sorting and searching algorithms.
+5. Reduce repetitive variable declarations.
