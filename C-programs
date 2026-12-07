@@ -640,3 +640,28 @@ This creates an integer array capable of storing five elements.
 3. Array Initialization
 An array can be initialized at the time of declaration.
 int numbers[5] = {10, 20, 30, 40, 50};
+Individual elements can be accessed using their index.
+printf("%d", numbers[0]);
+
+
+Output:
+10
+
+
+Important: Array indexing in C starts from 0, not 1.
+4. Array Traversal Using a Loop
+Array traversal means accessing each element of an array one by one.
+#include <stdio.h>
+
+int main() {
+    int arr[5] = {10, 20, 30, 40, 50};
+
+    for(int i = 0; i < 5; i++) {
+        printf("%d ", arr[i]);
+    }
+
+    return 0;
+}
+
+
+Output:
