@@ -716,3 +716,17 @@ Sum = 150
 3. Provide efficient indexed access.
 4. Help implement sorting and searching algorithms.
 5. Reduce repetitive variable declarations.
+1. Introduction to Pointers
+A pointer is a special variable that stores the memory address of another variable.
+- Normal variable stores a value.
+- Pointer variable stores a memory address.
+- Pointers are used for memory access and efficient data handling.
+2. Pointer Declaration
+Syntax:
+data_type *pointer_name;
+
+
+Example:
+int *ptr;
+float *fptr;
+char *cptr;
