@@ -730,3 +730,49 @@ Example:
 int *ptr;
 float *fptr;
 char *cptr;
+
+
+3. Address Operator (&)
+The & operator is called the address operator.
+
+It is used to get the memory address of a variable.
+
+Example:
+#include <stdio.h>
+
+int main()
+{
+    int a = 10;
+
+    printf("%d\n", a);
+    printf("%p", (void*)&a);
+
+    return 0;
+}
+
+
+Output:
+10
+0x7ffd1234
+
+
+Note: The memory address shown in the output is an example. Actual addresses vary.
+4. Dereference Operator (*)
+The * operator is used to access the value stored at the memory address held by a pointer.
+
+Example:
+#include <stdio.h>
+
+int main()
+{
+    int a = 20;
+    int *ptr = &a;
+
+    printf("%d", *ptr);
+
+    return 0;
+}
+
+
+Output:
+20
