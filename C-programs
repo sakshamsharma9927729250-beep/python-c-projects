@@ -776,3 +776,48 @@ int main()
 
 Output:
 20
+Explanation:
+- a = 20 stores the value 20.
+- ptr = &a stores the address of variable a.
+- *ptr accesses the value stored at that address.
+5. Working of Pointers
+
+
+
+
+
+
+
+
+w3resource.com
+
+
+Example:
+int x = 10;
+int *p = &x;
+
+
+Variable	Meaning
+x	Stores value 10
+&x	Address of x
+p	Stores address of x
+*p	Value of x (10)
+
+6. Program to Change Value Using Pointer
+#include <stdio.h>
+
+int main()
+{
+    int a = 10;
+    int *ptr = &a;
+
+    *ptr = 50;
+
+    printf("Value of a = %d", a);
+
+    return 0;
+}
+
+
+Output:
+Value of a = 50
