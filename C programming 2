@@ -7,3 +7,36 @@ The series starts with 0 and 1.
 Example:
 
 0, 1, 1, 2, 3, 5, 8, 13, 21, 34
+
+2. Mathematical Formula
+\[
+F(n)=F(n-1)+F(n-2)
+\]
+
+Where:
+- F(0) = 0
+- F(1) = 1
+3. Program Using Loop
+#include <stdio.h>
+
+int main() {
+    int n, a = 0, b = 1, c;
+
+    printf("Enter number of terms: ");
+    scanf("%d", &n);
+
+    for(int i = 0; i < n; i++) {
+        printf("%d ", a);
+
+        c = a + b;
+        a = b;
+        b = c;
+    }
+
+    return 0;
+}
+
+
+Output:
+Enter number of terms: 7
+0 1 1 2 3 5 8
