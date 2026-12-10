@@ -821,3 +821,14 @@ int main()
 
 Output:
 Value of a = 50
+
+C PROGRAMMING – PAGE 14
+Fibonacci Series in C
+1. Definition
+The Fibonacci series is a sequence of numbers in which each number is the sum of the previous two numbers.
+
+The series starts with 0 and 1.
+
+Example:
+
+0, 1, 1, 2, 3, 5, 8, 13, 21, 34
