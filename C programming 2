@@ -40,3 +40,36 @@ int main() {
 Output:
 Enter number of terms: 7
 0 1 1 2 3 5 8
+
+Call by Value and Call by Reference
+1. Introduction
+In C programming, arguments can be passed to functions in different ways. The two commonly discussed methods are Call by Value and Call by Reference.
+
+These methods determine how a function receives and works with data.
+2. Call by Value
+Call by Value is a method in which a copy of the original variable's value is passed to a function.
+
+Any changes made to the copied value inside the function do not affect the original variable.
+
+Example:
+#include <stdio.h>
+
+void change(int x)
+{
+    x = 100;
+}
+
+int main()
+{
+    int a = 10;
+
+    change(a);
+
+    printf("%d", a);
+
+    return 0;
+}
+
+
+Output:
+10
