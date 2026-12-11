@@ -73,3 +73,48 @@ int main()
 
 Output:
 10
+Explanation:
+- Variable a contains 10.
+- A copy of its value is passed to the function.
+- The function changes its local variable x.
+- The original variable a remains unchanged.
+3. Call by Reference
+Call by Reference means working with the original variable through its address.
+
+In C, this behavior is achieved by passing pointers to functions.
+
+Example:
+#include <stdio.h>
+
+void change(int *x)
+{
+    *x = 100;
+}
+
+int main()
+{
+    int a = 10;
+
+    change(&a);
+
+    printf("%d", a);
+
+    return 0;
+}
+
+
+Output:
+100
+
+
+Explanation:
+- &a passes the address of variable a.
+- The pointer x receives that address.
+- *x = 100 modifies the original variable.
+- Therefore, the value of a becomes 100.
+4. Difference Between Call by Value and Call by Reference
+Call by Value	Pointer-Based Reference
+Passes a copy of the value	Passes the address
+Original variable remains unchanged by local assignment	Original variable can be modified
+Uses normal variables	Uses pointer parameters
+Protects the original value from direct modification	Allows modification of original data
