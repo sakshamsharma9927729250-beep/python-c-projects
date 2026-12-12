@@ -118,3 +118,11 @@ Passes a copy of the value	Passes the address
 Original variable remains unchanged by local assignment	Original variable can be modified
 Uses normal variables	Uses pointer parameters
 Protects the original value from direct modification	Allows modification of original data
+
+
+1. What is Dynamic Memory Allocation?
+Dynamic Memory Allocation (DMA) is a technique used to allocate memory during program execution rather than at compile time.
+
+It allows programmers to allocate memory according to their requirements.
+
+Definition: Dynamic memory allocation is the process of allocating and releasing memory at runtime using special functions available in the C standard library.
