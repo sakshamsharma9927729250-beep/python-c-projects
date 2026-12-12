@@ -126,3 +126,16 @@ Dynamic Memory Allocation (DMA) is a technique used to allocate memory during pr
 It allows programmers to allocate memory according to their requirements.
 
 Definition: Dynamic memory allocation is the process of allocating and releasing memory at runtime using special functions available in the C standard library.
+
+2. Need for Dynamic Memory Allocation
+- Memory can be allocated according to user requirements.
+- It reduces unnecessary memory usage.
+- It allows flexible data structures.
+- It supports variable-sized arrays and linked lists.
+3. Dynamic Memory Allocation Functions
+The C programming language provides four important memory management functions in stdlib.h.
+Function	Purpose
+malloc()	Allocates a block of memory
+calloc()	Allocates memory and initializes it to zero
+realloc()	Changes the size of allocated memory
+free()	Releases allocated memory
