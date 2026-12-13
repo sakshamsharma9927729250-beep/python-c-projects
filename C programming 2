@@ -130,7 +130,82 @@ Definition: Dynamic memory allocation is the process of allocating and releasing
 2. Need for Dynamic Memory Allocation
 - Memory can be allocated according to user requirements.
 - It reduces unnecessary memory usage.
-- It allows flexible data structures.
+- It allows flexible data struc4. malloc() Function
+The malloc() function allocates a specified amount of memory at runtime.
+
+Syntax:
+ptr = malloc(size);
+
+
+Example:
+#include <stdio.h>
+#include <stdlib.h>
+
+int main()
+{
+    int *ptr;
+
+    ptr = malloc(5 * sizeof(int));
+
+    if (ptr == NULL)
+    {
+        printf("Memory allocation failed");
+        return 1;
+    }
+
+    free(ptr);
+
+    return 0;
+}
+
+
+Explanation:
+- malloc() allocates memory for five integers.
+- sizeof(int) determines the size of one integer.
+- NULL indicates allocation failure.
+- free() releases the allocated memory.
+5. calloc() Function
+The calloc() function allocates memory for multiple elements and initializes all allocated bytes to zero.
+
+Syntax:
+ptr = calloc(number_of_elements, size);
+
+
+Example:
+int *ptr = calloc(5, sizeof(int));
+
+
+This allocates memory for five integers, initialized to zero.
+6. realloc() Function
+The realloc() function changes the size of an existing dynamically allocated memory block.
+
+Syntax:
+new_ptr = realloc(ptr, new_size);
+
+
+It may expand or shrink the allocated memory block. The block may move to a different memory location.
+7. free() Function
+The free() function releases dynamically allocated memory.
+
+Syntax:
+free(ptr);
+ptr = NULL;
+
+
+It helps prevent memory leaks when allocated memory is no longer needed.
+8. Difference Between malloc() and calloc()
+malloc()	calloc()
+Takes one argument	Takes two arguments
+Allocates a memory block	Allocates memory for multiple elements
+Memory is uninitialized	Memory is initialized to zero
+Generally used for single block allocation	Commonly used for arrays
+
+9. Advantages of Dynamic Memory Allocation
+1. Flexible memory management.
+2. Efficient use of available memory.
+3. Supports variable-sized data structures.
+4. Useful for linked lists and trees.
+5. Memory can be released when no longer required.tures.
 - It supports variable-sized arrays and linked lists.
 3. Dynamic Memory Allocation Functions
 The C programming language provides four important memory management functions in stdlib.h.
@@ -139,3 +214,5 @@ malloc()	Allocates a block of memory
 calloc()	Allocates memory and initializes it to zero
 realloc()	Changes the size of allocated memory
 free()	Releases allocated memory
+
+
