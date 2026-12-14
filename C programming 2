@@ -252,3 +252,14 @@ int main() {
     arr = NULL;
     return 0;
 }
+
+2. Common Mistakes / Best Practices (Section 10)
+College viva aur lab exams mein yeh points kaafi kaam aate hain:
+
+Always check for NULL: Allocation fail hone par NULL return hota hai; bina check kiye dereference karne par crash (segmentation fault) aata hai.
+
+Safe realloc pattern: Direct ptr = realloc(ptr, ...) karne ke bajaye temporary pointer use karo, warna fail hone par purana address kho sakta hai.
+
+Avoid memory leaks & dangling pointers: Har malloc/calloc/realloc ke saath free(ptr) call karo aur ptr = NULL set karo.
+
+Stack vs. Heap: Local variables stack par jaate hain, jabki dynamic memory heap par allocate hoti hai.
