@@ -263,3 +263,23 @@ Safe realloc pattern: Direct ptr = realloc(ptr, ...) karne ke bajaye temporary p
 Avoid memory leaks & dangling pointers: Har malloc/calloc/realloc ke saath free(ptr) call karo aur ptr = NULL set karo.
 
 Stack vs. Heap: Local variables stack par jaate hain, jabki dynamic memory heap par allocate hoti hai.
+
+11. Structures (struct) and Unions (union) in CA. Structure (struct)A structure is a user-defined data type that allows you to group variables of different data types under a single name. Each member gets its own separate memory location.Syntax & Example:C#include <stdio.h>
+#include <string.h>
+
+struct Student {
+    int id;
+    char name[50];
+    float marks;
+};
+
+int main() {
+    struct Student s1;
+    s1.id = 101;
+    strcpy(s1.name, "Saksham");
+    s1.marks = 92.5;
+
+    printf("ID: %d\nName: %s\nMarks: %.2f\n", s1.id, s1.name, s1.marks);
+    return 0;
+}
+B. Union (union)A union is similar to a structure, except all members share the same memory location. The size of a union is equal to the size of its largest member, meaning only one member can hold a value at a time.C. Difference Between Structure and UnionFeatureStructure (struct)Union (union)Memory AllocationSeparate memory is allocated for each member.Shared memory is allocated (size of the largest member).AccessAll members can be accessed and modified simultaneously.Only one member can be accessed properly at a time.KeywordstructunionUse CaseStoring records (e.g., Employee, Student data).Memory-constrained environments or type-punning.
