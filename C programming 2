@@ -283,3 +283,35 @@ int main() {
     return 0;
 }
 B. Union (union)A union is similar to a structure, except all members share the same memory location. The size of a union is equal to the size of its largest member, meaning only one member can hold a value at a time.C. Difference Between Structure and UnionFeatureStructure (struct)Union (union)Memory AllocationSeparate memory is allocated for each member.Shared memory is allocated (size of the largest member).AccessAll members can be accessed and modified simultaneously.Only one member can be accessed properly at a time.KeywordstructunionUse CaseStoring records (e.g., Employee, Student data).Memory-constrained environments or type-punning.
+
+12. File Handling in C (stdio.h)File handling allows a C program to create, read, update, and delete files stored permanently on disk using a FILE pointer.Common File ModesModeDescription"r"Opens an existing file for reading (returns NULL if file doesn't exist)."w"Opens a file for writing (creates new file or overwrites existing content)."a"Opens a file for appending (adds data to the end without overwriting)."r+"Opens an existing file for both reading and writing."w+"Opens a file for reading and writing (overwrites existing file).Complete Runnable File Handling Example (Write + Read)C#include <stdio.h>
+
+int main() {
+    FILE *fptr;
+    char buffer[100];
+
+    // 1. Writing to a file
+    fptr = fopen("notes.txt", "w");
+    if (fptr == NULL) {
+        printf("Error opening file for writing!\n");
+        return 1;
+    }
+    fprintf(fptr, "Hello C Programming!\nFile handling is working properly.\n");
+    fclose(fptr);
+
+    // 2. Reading from the file
+    fptr = fopen("notes.txt", "r");
+    if (fptr == NULL) {
+        printf("Error opening file for reading!\n");
+        return 1;
+    }
+
+    printf("File Contents:\n");
+    while (fgets(buffer, sizeof(buffer), fptr) != NULL) {
+        printf("%s", buffer);
+    }
+    fclose(fptr);
+
+    return 0;
+}
+13. Preprocessor Directives & MacrosPreprocessor directives are instructions processed before actual compilation begins. They always start with #.#include: Includes header files (e.g., #include <stdio.h>).#define: Defines constants or macros (e.g., #define PI 3.14159, #define SQUARE(x) ((x) * (x))).#ifdef / #ifndef / #endif: Conditional compilation used to include or exclude blocks of code based on whether a macro is defined.
