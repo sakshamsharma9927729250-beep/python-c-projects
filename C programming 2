@@ -315,3 +315,32 @@ int main() {
     return 0;
 }
 13. Preprocessor Directives & MacrosPreprocessor directives are instructions processed before actual compilation begins. They always start with #.#include: Includes header files (e.g., #include <stdio.h>).#define: Defines constants or macros (e.g., #define PI 3.14159, #define SQUARE(x) ((x) * (x))).#ifdef / #ifndef / #endif: Conditional compilation used to include or exclude blocks of code based on whether a macro is defined.
+14. Command-Line Arguments (argc and argv)
+Command-line arguments let you pass inputs to a C program when launching it from the terminal or command prompt, rather than prompting the user interactively with scanf.
+
+argc (Argument Count): An int storing the total number of arguments passed, including the program name itself (so argc is always at least 1 when invoked normally).
+
+argv (Argument Vector): An array of character pointers (char *argv[]) where argv[0] is the program's name/path, argv[1] through argv[argc - 1] are the passed arguments, and argv[argc] is NULL.
+
+Example: Reading Command-Line Arguments
+C
+#include <stdio.h>
+#include <stdlib.h>
+
+int main(int argc, char *argv[]) {
+    printf("Argument count (argc): %d\n", argc);
+
+    for (int i = 0; i < argc; i++) {
+        printf("argv[%d]: %s\n", i, argv[i]);
+    }
+
+    // Example: converting a numeric argument from string to integer
+    if (argc >= 3) {
+        int a = atoi(argv[1]);
+        int b = atoi(argv[2]);
+        printf("Sum of first two numeric args: %d\n", a + b);
+    }
+
+    return 0;
+}
+Note on atoi vs strtol: atoi() is quick for simple notes, while strtol() is safer in production code because it detects invalid non-numeric input and overflow.
