@@ -344,3 +344,18 @@ int main(int argc, char *argv[]) {
     return 0;
 }
 Note on atoi vs strtol: atoi() is quick for simple notes, while strtol() is safer in production code because it detects invalid non-numeric input and overflow.
+15. Standard Streams (stderr) and Basic Error HandlingIn C, programs automatically have three standard I/O streams defined in <stdio.h>:StreamTypical PurposeDefault DestinationstdinStandard inputKeyboardstdoutStandard output (normal results)Console / ScreenstderrStandard error (diagnostics & errors)Console / Screen (unbuffered)Sending errors to stderr keeps error messages separate from normal program output if someone redirects stdout to a file (for example, ./app > output.txt).Using errno and perror()When library or system calls fail (such as fopen()), they often set the global error code errno (declared in <errno.h>). Calling perror("context") prints your custom message followed by a colon and the system's description of the error to stderr.C#include <stdio.h>
+#include <errno.h>
+
+int main(void) {
+    FILE *fp = fopen("missing_file.txt", "r");
+    if (fp == NULL) {
+        // Prints: Failed to open missing_file.txt: No such file or directory
+        perror("Failed to open missing_file.txt");
+        return 1;
+    }
+
+    fclose(fp);
+    return 0;
+}
+Quick Checklist Before Committing Your NotesConsistent formatting: Notice in your current file that some sections have headings/code jammed onto single lines (such as line 317). Splitting those onto clean lines before hitting Commit changes... will make the file much easier to scan later.Header hygiene: Always include <stdio.h> for I/O and <errno.h> when inspecting errno or calling perror().
