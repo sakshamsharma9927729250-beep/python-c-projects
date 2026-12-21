@@ -359,3 +359,49 @@ int main(void) {
     return 0;
 }
 Quick Checklist Before Committing Your NotesConsistent formatting: Notice in your current file that some sections have headings/code jammed onto single lines (such as line 317). Splitting those onto clean lines before hitting Commit changes... will make the file much easier to scan later.Header hygiene: Always include <stdio.h> for I/O and <errno.h> when inspecting errno or calling perror().
+
+The Fibonacci series is a sequence of numbers in which each number is the sum of the previous two numbers.
+
+$$F(n) = F(n - 1) + F(n - 2)$$
+
+---
+
+## 13. Preprocessor Directives & Macros
+
+Preprocessor directives are instructions processed before actual compilation begins. They always start with `#`.
+
+* `#include`: Includes header files (e.g., `#include <stdio.h>`).
+* `#define`: Defines constants or macros (e.g., `#define PI 3.14159`, `#define SQUARE(x) ((x) * (x))`).
+* `#ifdef` / `#ifndef` / `#endif`: Conditional compilation used to include or exclude blocks of code based on whether a macro is defined.
+
+---
+
+## 14. Command-Line Arguments (`argc` and `argv`)
+
+Command-line arguments let you pass inputs to a C program when launching it from the terminal or command prompt, rather than prompting the user interactively with `scanf`.
+
+* **`argc` (Argument Count):** An `int` storing the total number of arguments passed, including the program name itself (so `argc` is always at least `1` when invoked normally).
+* **`argv` (Argument Vector):** An array of character pointers (`char *argv[]`) where `argv[0]` is the program's name/path, `argv[1]` through `argv[argc - 1]` are the passed arguments, and `argv[argc]` is `NULL`.
+
+### Example: Reading Command-Line Arguments
+
+```c
+#include <stdio.h>
+#include <stdlib.h>
+
+int main(int argc, char *argv[]) {
+    printf("Argument count (argc): %d\n", argc);
+
+    for (int i = 0; i < argc; i++) {
+        printf("argv[%d]: %s\n", i, argv[i]);
+    }
+
+    // Example: converting a numeric argument from string to integer
+    if (argc >= 3) {
+        int a = atoi(argv[1]);
+        int b = atoi(argv[2]);
+        printf("Sum of first two numeric args: %d\n", a + b);
+    }
+
+    return 0;
+}
